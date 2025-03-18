@@ -2,6 +2,10 @@
 name = "wn-parser"
 version = "0.1.0"
 edition = "2021"
+license = "MIT"
+authors = ["Felix Schütt <>"]
+description = "Simple Rust parser for WordNet database files"
+categories = [""]
 
 [dependencies]
 serde = "1"
