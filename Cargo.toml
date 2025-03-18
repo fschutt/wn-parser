@@ -5,7 +5,7 @@ edition = "2021"
 license = "MIT"
 authors = ["Felix Schütt <>"]
 description = "Simple Rust parser for WordNet database files"
-categories = [""]
+categories = ["text-processing"]
 
 [dependencies]
 serde = "1"
